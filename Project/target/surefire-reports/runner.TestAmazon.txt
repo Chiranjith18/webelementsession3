@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------------
+Test set: runner.TestAmazon
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 10.215 s <<< FAILURE! - in runner.TestAmazon
+testAmazon(runner.TestAmazon)  Time elapsed: 9.581 s  <<< FAILURE!
+org.openqa.selenium.remote.UnreachableBrowserException: 
+Error communicating with the remote browser. It may have died.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '5.15.133+', java.version: '11.0.22'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [1fa51c15cef65de10937d7b579119b8e, quit []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 122.0.6261.69, chrome: {chromedriverVersion: 122.0.6261.69 (81bc525b6a36..., userDataDir: /tmp/.org.chromium.Chromium...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36787}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.80.9.3:4444/session..., se:cdpVersion: 122.0.6261.69, se:vnc: ws://10.80.9.3:4444/session..., se:vncEnabled: true, se:vncLocalAddress: ws://10.80.9.3:7900, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1fa51c15cef65de10937d7b579119b8e
+	at runner.TestAmazon.testAmazon(TestAmazon.java:36)
+Caused by: java.io.UncheckedIOException: java.io.IOException: /10.80.9.3:34428: GOAWAY received
+	at runner.TestAmazon.testAmazon(TestAmazon.java:36)
+Caused by: java.io.IOException: /10.80.9.3:34428: GOAWAY received
+
